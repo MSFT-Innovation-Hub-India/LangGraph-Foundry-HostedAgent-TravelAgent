@@ -42,6 +42,17 @@ The real power comes from Foundry's **turnkey publishing** capability. Once your
 
 Behind the scenes, Foundry's publishing process deploys an **Azure Bot Service** application that connects to your hosted agent's endpoint and configures access from the different channels. You focus on building the agent logic; Foundry handles the plumbing.
 
+### 🎬 Watch the Demo
+
+[![Watch the Demo Video](https://img.youtube.com/vi/8PezEmkvhiY/maxresdefault.jpg)](https://youtu.be/8PezEmkvhiY)
+
+*Click the image above to watch the full walkthrough on YouTube*
+
+### 📚 Related Articles
+
+- **LinkedIn Article:** [Microsoft Foundry - One Agent, Many Channels](https://www.linkedin.com/pulse/microsoft-foundry-one-agent-many-channels-srikantan-sankaran-rdz0c/)
+- **Tech Community Blog:** [LangGraph Agents - Hosted Agents in Microsoft Foundry](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/langgraph-agents---hosted-agents-in-microsoft-foundry/4481163)
+
 ### ⚠️ Public Preview Notice
 
 Microsoft Foundry is currently in **Public Preview**. During development of this sample, we encountered several issues that required workarounds—particularly around non-streaming mode support for channels like Teams and M365 Copilot. These issues and their solutions are documented in the [Troubleshooting](#troubleshooting) section.
